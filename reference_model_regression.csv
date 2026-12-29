@@ -1,0 +1,17 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T02,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T03,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T04,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T05,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T06,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T07,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T08,Supplied practice row,1,1,PASS,evidence/reference_model_regression.csv
+T09,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T10,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T11,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T12,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T13,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T14,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T15,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv
+T16,Supplied practice row,0,0,PASS,evidence/reference_model_regression.csv

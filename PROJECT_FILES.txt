@@ -1,0 +1,7 @@
+SWYNEX VLSI Task 02 submission
+rtl/                 Synthesizable Verilog
+testbench/           Self-checking Verilog testbench
+data/                Original supplied practice inputs and dictionary
+validation/          Original template and completed validation
+evidence/            Reference-model regression CSV and log
+README.md            Design, reproduction, assumptions, limitations
